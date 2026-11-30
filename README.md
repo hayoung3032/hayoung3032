@@ -43,8 +43,7 @@ creating, and trying new things.
 
 ### 🏡 05. My Little Space
 
-[Visit my personal portfolio](https://hayoung3032.github.io)
-
+[Visit my personal portfolio](https://hayoung3032.github.io/little-room/)
 ---
 
 <div align="center">
